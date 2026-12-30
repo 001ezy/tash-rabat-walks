@@ -1,19 +1,28 @@
 # ТҮНДҮК
 
-[Открыть интерактивный 3D-дизайн](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/)
+[Панорама учебного коворкинга 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#panorama) · [Галерея Blender Cycles](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#cycles)
 
-В галерее собраны шесть визуализаций. Выберите «Коворкинг 3D» или «Зал 3D», чтобы рассмотреть этаж сверху и изнутри. Перетаскивайте модель пальцем или мышью. Меняйте масштаб двумя пальцами или колёсиком.
+Во вкладке «Рендеры» пять ракурсов из двух сцен Blender 4.5 LTS. Нажмите на кадр, чтобы его увеличить. Во вкладке «360°» осмотритесь, перетаскивая панораму мышью или пальцем. Вид за окнами иллюстративный.
 
-Для 3D нужен браузер с WebGL 2. Галерея работает и без него. Визуализации передают концепцию интерьера и могут отличаться от объёмной модели.
+Выберите «Коворкинг 3D» или «Зал 3D», чтобы посмотреть расстановку сверху или изнутри. Меняйте масштаб двумя пальцами или колёсиком. Для интерактивной модели и панорамы нужен браузер с WebGL 2. Статичные виды доступны и без WebGL.
 
-[Three.js — лицензия MIT](THREE-LICENSE.txt)
+В интерактивной модели упрощены освещение и мелкие предметы. Во вкладке «Эскизы» сохранены шесть ранних художественных иллюстраций, которые могут отличаться от расстановки в модели.
 
 ### Расстановка мебели
 
-- [Коворкинг на 48 мест](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=48#plan) — 20 за общими столами, 12 у окон, 6 в командной зоне, 4 у стены с номером 03 и 6 в индивидуальных кабинах.
-- [Места для самостоятельной подготовки](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=48#study) оборудованы перегородками, настольными лампами и розетками.
-- [Кофемашина и диспенсер питьевой воды](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=48#coffee) размещены у лестницы.
-- [Кабины 01–04 у стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=48#cabins) и [кабины 05–06 в центре](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=48#pair).
-- [Конференц-зал на 40 зрителей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=48#seating) — 39 кресел и одно место для посетителя на коляске.
+- [Коворкинг на 48 мест](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#plan) — 20 за общими столами, 12 у окон, 6 в командной зоне, 4 у стены с номером 03 и 6 в индивидуальных кабинах.
+- [Места для самостоятельной подготовки](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#study) оборудованы перегородками, настольными лампами и розетками.
+- [Кофемашина и диспенсер питьевой воды](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#coffee) размещены у лестницы.
+- [Кабины 01–04 у стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#cabins) и [кабины 05–06 в центре](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#pair).
+- [Конференц-зал на 40 зрителей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#seating) — 39 кресел и одно место для посетителя на коляске.
 
 Вместимость по эскизу подлежит проверке с учётом эвакуации, доступности и вентиляции.
+
+### Материалы и лицензии
+
+[Three.js](THREE-LICENSE.txt) распространяется по лицензии MIT. Текстуры и окружение [Poly Haven](https://polyhaven.com/license) доступны по лицензии CC0.
+
+- [Bamboo Veneer](https://polyhaven.com/a/bamboo_veneer) и [Oak Veneer 01](https://polyhaven.com/a/oak_veneer_01) — Jenelle van Heerden
+- [White Plaster 02](https://polyhaven.com/a/white_plaster_02) и [Plaster Grey 04](https://polyhaven.com/a/plaster_grey_04) — Rob Tuytel
+- [Poly Wool Herringbone](https://polyhaven.com/a/poly_wool_herringbone) — colormass, Rico Cilliers
+- [Nagoya Wall Path](https://polyhaven.com/a/nagoya_wall_path) — Greg Zaal

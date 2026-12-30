@@ -8,9 +8,44 @@
 @media(max-width:850px){#help,#sub{display:none}header{height:64px}#logo{width:27px;height:27px}b{font-size:15px}nav button{padding:9px 12px}.row{gap:9px}footer{min-height:80px}#bar button{padding:10px}#count{display:none}#tools button{width:36px;height:36px}small{font-size:9px}#bar{bottom:8px}}
 @media(max-width:385px){header b{display:none}header nav{margin:auto}}@media(max-width:460px){#logo{display:none}nav button{font-size:12px;padding:8px}b{font-size:13px}#tools{gap:6px}#tools button{width:33px;height:33px}header,footer{padding:0 12px}}
 @media(max-height:500px){header{height:45px}footer{min-height:43px}small,#help,#logo{display:none}h2{font-size:16px;margin:0}nav button,#bar button{padding:6px 10px}#bar{bottom:5px}#tools button{width:30px;height:30px;font-size:17px}}
-@media(max-width:680px){#logo,header b{display:none}header nav{margin:auto}header{padding:0 4px}nav{gap:1px}nav button{padding:9px 7px;font-size:12px;white-space:nowrap}#bar{justify-content:flex-start;scrollbar-width:none}#tag{letter-spacing:.06em}}@media(max-width:365px){nav button{font-size:11px;padding:8px 4px}}@media(min-width:681px) and (max-width:1070px){#sub{display:none}}#jump{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#161616e8;color:white;padding:12px 19px;border:1px solid #ffffff77;border-radius:40px;font-size:13px;white-space:nowrap}#jump:hover{background:#413a31}#jump:after{content:"";display:inline-block;width:6px;height:6px;margin:0 1px 1px 9px;border-top:1.5px solid #e6c48b;border-right:1.5px solid #e6c48b;transform:rotate(45deg)}@media(max-height:500px){#jump{bottom:5px;padding:7px 13px}}@media(max-width:480px){h2{font-size:15px}}@media(max-width:440px){header b{display:none}header nav{margin:auto}} body{height:100dvh} nav button{white-space:nowrap}</style>
+@media(max-width:680px){#logo,header b{display:none}header nav{margin:auto}header{padding:0 4px}nav{gap:1px}nav button{padding:9px 7px;font-size:12px;white-space:nowrap}#bar{justify-content:flex-start;scrollbar-width:none}#tag{letter-spacing:.06em}}@media(max-width:365px){nav button{font-size:11px;padding:8px 4px}}@media(min-width:681px) and (max-width:1070px){#sub{display:none}}#jump{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#161616e8;color:white;padding:12px 19px;border:1px solid #ffffff77;border-radius:40px;font-size:13px;white-space:nowrap}#jump:hover{background:#413a31}#jump:after{content:"";display:inline-block;width:6px;height:6px;margin:0 1px 1px 9px;border-top:1.5px solid #e6c48b;border-right:1.5px solid #e6c48b;transform:rotate(45deg)}@media(max-height:500px){#jump{bottom:5px;padding:7px 13px}}@media(max-width:480px){h2{font-size:15px}}
+#poster{cursor:zoom-in;user-select:none;transition:transform .23s ease}
+#poster.zoomed{cursor:zoom-out;transform:scale(1.8)}
+#tour{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline:none}
+#tour:active{cursor:grabbing}
+#badge{background:#141410c9;backdrop-filter:blur(12px);font-size:10px;letter-spacing:.15em;text-transform:uppercase;pointer-events:none}
+#strip{display:flex;justify-content:center;align-items:center;gap:7px}
+#strip button{border-radius:5px;opacity:.56;padding:2px;outline:1px solid transparent}
+#strip img{display:block;width:clamp(49px,5.1vw,85px);height:clamp(32px,3.1vw,52px);border-radius:3px;object-fit:cover}
+#strip button.active{opacity:1;outline-color:#e6ca99}
+#strip button:hover,#strip button:focus-visible{opacity:1;outline-color:#e6ca99}
+#full svg{vertical-align:middle}
+#tools{flex-shrink:0}
+#jump{letter-spacing:.02em;background:#201e1ad6;backdrop-filter:blur(14px)}
+#tourButton:not(.on){color:#edca8b}
+#gallery:not(.on){color:#c1bcb4}
+@media(min-width:851px) and (max-width:1200px){#sub{display:none}nav button{padding:10px 14px}footer{gap:8px}#tools{gap:8px}#strip{gap:5px}}
+@media(max-width:940px){#count{display:none}header b{font-size:14px}#strip img{width:45px;height:31px}#tools button{width:34px;height:34px}}
+@media(max-width:780px){header b,#logo{display:none}header nav{margin:auto}#strip{position:absolute;left:50%;transform:translateX(-50%);bottom:15px;gap:5px}#strip img{width:42px;height:26px}
+body[data-mode="4"] footer,body[data-mode="0"] footer{min-height:122px;padding-bottom:48px}
+footer{gap:7px}#tools{gap:6px}#badge{left:12px;top:12px;padding:7px 10px}#tag{letter-spacing:.045em}h2{font-size:16px}#jump{bottom:14px}}
+@media(max-width:450px){header{height:54px}nav button{padding:9px 8px;font-size:12px}#tools button{width:31px;height:31px;font-size:17px}}
+@media(max-width:360px){nav button{padding:8px 6px;font-size:11px}#strip img{width:38px;height:22px}h2{font-size:14px}#tag{font-size:8px}}
+@media(max-width:320px){nav button{padding:8px 4px}}
+@media(max-height:500px){#strip{display:none}body[data-mode] footer{min-height:44px;padding-bottom:0}header{height:43px}#badge{top:6px;left:8px;padding:5px 7px;font-size:9px}#tools button{width:29px;height:29px}#jump{bottom:6px;padding:6px 12px;font-size:11px}}
+#matte{display:none;pointer-events:none}
+@media (orientation:portrait) and (min-height:510px){
+ #matte{display:block;position:absolute;left:-10%;top:-10%;width:120%;height:120%;object-fit:cover;filter:blur(35px) saturate(.8) brightness(.46)}
+ body[data-mode="4"] main::after,body[data-mode="0"] main::after{content:"Нажмите на кадр, чтобы увеличить";position:absolute;left:0;right:0;text-align:center;top:calc(50% + 28.125vw + 15px);font-size:12px;color:#fff9efc7;pointer-events:none}
+ body:has(#poster.zoomed) main::after{display:none}
+ #poster.zoomed{transform:scale(1.95)}
+}
+@media(max-width:480px){body[data-mode="5"] #bar button{padding:10px 9px;font-size:12px}body[data-mode="5"] #bar{gap:1px}}
+@media(max-width:360px){body[data-mode="5"] #bar button{padding:9px 6px;font-size:11px}header{padding:0 2px}}
+@media(max-width:320px){nav button{font-size:10.5px;padding:8px 4px}#tools{gap:4px}}
+body{height:100dvh} nav button{white-space:nowrap}</style>
 <header><div class="row"><svg id="logo" viewBox="-50 -50 100 100" stroke="#dfbf8e" stroke-width="1.8" fill="none"><circle r="45"/><circle r="26"/><g id="spokes"></g></svg><b>ТҮНДҮК</b><small id="sub">Бишкек &nbsp; / &nbsp; КГУ им. И. Арабаева</small></div>
-<nav><button id="gallery">Галерея</button><button id="floor3">Коворкинг 3D</button><button id="pods">6 кабин</button><button id="floor1">Зал 3D</button></nav></header>
-<main><img id="poster" src="studio.jpg?v=48" fetchpriority="high" alt="Коворкинг"><canvas id="space" hidden></canvas><button hidden id="jump">Смотреть в 3D</button><div id="badge" hidden>3D</div><div id="bar" hidden></div><div id="msg" hidden></div></main>
-<footer><div><small id="tag"></small><h2 id="name"></h2></div><div id="help"></div><div class="row" id="tools"><span id="count"></span><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Вперёд">→</button><button id="reset" aria-label="Вернуть вид" title="Вернуть вид">↺</button><button id="full" aria-label="На весь экран" title="На весь экран">⛶</button></div></footer>
-<script>window.pics=["studio.jpg?v=48", "study.jpg?v=48", "hall.jpg?v=48", "coffee.jpg?v=48", "cabins.jpg?v=48", "meeting.jpg?v=48"];window.tex=["A.png", "B.png", "C.png"];</script><script src="app.js?v=48"></script></html>
+<nav><button id="renders">Рендеры</button><button id="tourButton">360°</button><button id="floor3">Коворкинг 3D</button><button id="floor1">Зал 3D</button><button id="gallery">Эскизы</button></nav></header>
+<main><img id="matte" alt="" aria-hidden="true" hidden><img id="poster" fetchpriority="high" alt="Коворкинг"><canvas id="tour" aria-label="Панорама учебного коворкинга" hidden></canvas><canvas id="space" hidden></canvas><button hidden id="jump">Смотреть в 3D</button><div id="badge" hidden>3D</div><div id="bar" hidden></div><div id="msg" hidden></div></main>
+<footer><div><small id="tag"></small><h2 id="name"></h2></div><div id="strip"></div><div id="help"></div><div class="row" id="tools"><span id="count"></span><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Вперёд">→</button><button id="reset" aria-label="Вернуть вид" title="Вернуть вид">↺</button><button id="full" aria-label="На весь экран" title="На весь экран"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button></div></footer>
+<script>window.pics=["studio.jpg?v=cycles1", "study.jpg?v=cycles1", "hall.jpg?v=cycles1", "coffee.jpg?v=cycles1", "cabins.jpg?v=cycles1", "meeting.jpg?v=cycles1"];window.tex=["A.png?v=cycles1", "B.png?v=cycles1", "C.png?v=cycles1", "trees.jpg?v=cycles1", "tile.jpg?v=cycles1"];window.renders=["cycles-studio.jpg?v=cycles1", "cycles-windows.jpg?v=cycles1", "cycles-study.jpg?v=cycles1", "cycles-cabins.jpg?v=cycles1", "cycles-hall.jpg?v=cycles1"];window.panoramaURL="cycles-panorama.jpg?v=cycles1";</script><script src="app.js?v=cycles1"></script></html>
