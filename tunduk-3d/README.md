@@ -1,22 +1,33 @@
-# ТҮНДҮК · Эскиз отделки залов
+# ТҮНДҮК · Отделка залов на трёх этажах
 
-[Все материалы](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/) · [Скачать проект ZIP](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/Tunduk_Finishes.zip) · [PDF для телефона](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/Tunduk_Finishes_Mobile.pdf) · [PDF для печати](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/Tunduk_Finishes.pdf)
+[Все материалы](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/?v=scope3) · [Скачать архив](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/Tunduk_Finishes.zip?v=scope3) · [PDF для телефона](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/Tunduk_Finishes_Mobile.pdf?v=scope3) · [PDF для печати](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/Tunduk_Finishes.pdf?v=scope3)
 
-Оба зала показаны без мебели. На полу серый ковролин, на стенах гладкие панели под молочный известняк и светлый орех. Над белой ячеистой решёткой «Грильято» видно чёрное матовое перекрытие. В эскизе принят шаг 150 × 150 мм. Размеры профилей и подвесов нужно сверить с образцом и обмерами.
+Планы АР-1, АР-2 и АР-3 лежат в основе эскиза. На первом этаже показан конференц-зал 02. На втором этаже два отдельных зала правого крыла, на третьем — открытый коворкинг, коридор, лестница и санузлы. Общая площадь четырёх залов по экспликациям составляет 343,94 м².
 
-## Конференц-зал первого этажа
+[Открыть схему помещений](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/files/Renders/Plans.png?v=scope3)
 
-[Вдоль зала](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#lectures) · [К входу](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#lectern) · [Панорама 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#hall-tour) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#hall-ceiling) · [Стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#hall-walls) · [Ковролин](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#hall-carpet) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#hall)
+## 1 этаж · Конференц-зал 02 · 73,65 м²
 
-## Учебный коворкинг третьего этажа
+[Рендер](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#lectures) · [Панорама](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#hall-tour) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#hall-ceiling) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#screen)
 
-[Вдоль панелей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#cycles) · [Витражи](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#daylight) · [Панорама 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#panorama) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#ceiling) · [Стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#walls) · [Ковролин](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#carpet) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish2#coworking)
+## 2 этаж · Зал 03 · 46,01 м²
 
-Для поворота панорамы перемещайте изображение пальцем или мышью. В 3D-модели можно осмотреть каждый этаж сверху и изнутри. Масштаб меняется двумя пальцами или колёсиком. Для интерактивных режимов нужен браузер с WebGL 2. Статичные изображения доступны и без WebGL.
+[Рендер](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#room03) · [Панорама](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#tour03) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#ceiling03) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#model03)
 
-Общие виды и панорамы подготовлены в Blender Cycles. В интерактивной модели освещение упрощено. Вид за окнами условный.
+## 2 этаж · Зал 04 · 37,21 м²
+
+[Рендер](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#room04) · [Панорама](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#tour04) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#ceiling04) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#model04)
+
+## 3 этаж · Коворкинг 01 · 187,07 м²
+
+[Рендер](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#cycles) · [Панорама](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#panorama) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#ceiling) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#studio)
+
+[Коридор 02](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#corridor) · [Лестница](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=scope3#stairs)
+
+Для 3D-модели и панорам нужен WebGL 2. Виды за окнами условные. Шаг решётки 150 × 150 мм и сечение профиля 10 × 40 мм нужно сверить с образцом.
 
 ### Материалы и лицензии
+
 
 [Three.js](THREE-LICENSE.txt) распространяется по лицензии MIT. Текстуры и окружение [Poly Haven](https://polyhaven.com/license) доступны по лицензии CC0.
 
