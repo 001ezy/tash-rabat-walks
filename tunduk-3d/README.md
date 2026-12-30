@@ -1,6 +1,10 @@
 # ТҮНДҮК
 
-[Панорама учебного коворкинга 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#panorama) · [Галерея Blender Cycles](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#cycles)
+[Панорама учебного коворкинга 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#panorama) · [Галерея Blender Cycles](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#cycles)
+
+[Потолок «Грильято» в панораме](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#ceiling) · [Ракурс у витражей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#daylight)
+
+Над рабочими местами третьего этажа расположена открытая графитовая решётка с шагом 150 мм. Сечение П-образных профилей составляет 10 × 40 мм. Под решёткой сохранены три кольцевых светильника с деревянными ламелями.
 
 Во вкладке «Рендеры» пять ракурсов из двух сцен Blender 4.5 LTS. Нажмите на кадр, чтобы его увеличить. Во вкладке «360°» осмотритесь, перетаскивая панораму мышью или пальцем. Вид за окнами иллюстративный.
 
@@ -10,11 +14,11 @@
 
 ### Расстановка мебели
 
-- [Коворкинг на 48 мест](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#plan) — 20 за общими столами, 12 у окон, 6 в командной зоне, 4 у стены с номером 03 и 6 в индивидуальных кабинах.
-- [Места для самостоятельной подготовки](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#study) оборудованы перегородками, настольными лампами и розетками.
-- [Кофемашина и диспенсер питьевой воды](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#coffee) размещены у лестницы.
-- [Кабины 01–04 у стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#cabins) и [кабины 05–06 в центре](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#pair).
-- [Конференц-зал на 40 зрителей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=cycles1#seating) — 39 кресел и одно место для посетителя на коляске.
+- [Коворкинг на 48 мест](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#plan) — 20 за общими столами, 12 у окон, 6 в командной зоне, 4 у стены с номером 03 и 6 в индивидуальных кабинах.
+- [Места для самостоятельной подготовки](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#study) оборудованы перегородками, настольными лампами и розетками.
+- [Кофемашина и диспенсер питьевой воды](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#coffee) размещены у лестницы.
+- [Кабины 01–04 у стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#cabins) и [кабины 05–06 в центре](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#pair).
+- [Конференц-зал на 40 зрителей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid1#seating) — 39 кресел и одно место для посетителя на коляске.
 
 Вместимость по эскизу подлежит проверке с учётом эвакуации, доступности и вентиляции.
 
