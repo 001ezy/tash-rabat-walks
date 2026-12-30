@@ -1,28 +1,18 @@
-# ТҮНДҮК
+# ТҮНДҮК · Эскиз отделки залов
 
-[Потолок конференц-зала 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#hall-ceiling) · [Вид на экран](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#lectures) · [Вид от трибуны](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#lectern)
+Оба зала показаны без мебели. На полу серый ковролин, на стенах гладкие панели под молочный известняк и светлый орех. Над белой ячеистой решёткой «Грильято» видно чёрное матовое перекрытие. В эскизе принят шаг 150 × 150 мм. Размеры профилей и подвесов нужно сверить с образцом и обмерами.
 
-[Панорама учебного коворкинга 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#panorama) · [Галерея Blender Cycles](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#cycles)
+## Конференц-зал первого этажа
 
-[Потолок «Грильято» в панораме](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#ceiling) · [Ракурс у витражей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#daylight) · [Командная зона](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#group)
+[Вдоль зала](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#lectures) · [К входу](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#lectern) · [Панорама 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#hall-tour) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#hall-ceiling) · [Стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#hall-walls) · [Ковролин](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#hall-carpet) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#hall)
 
-В конференц-зале первого этажа и в коворкинге третьего этажа расположена открытая графитовая решётка с шагом 150 мм. Сечение П-образных профилей составляет 10 × 40 мм. Под решёткой три световых кольца в коворкинге и два овальных светильника в зале.
+## Учебный коворкинг третьего этажа
 
-Во вкладке «Рендеры» семь ракурсов из двух сцен Blender 4.5 LTS. Нажмите на кадр, чтобы его увеличить. Во вкладке «360°» выберите этаж и осмотритесь, перетаскивая панораму мышью или пальцем. Вид за окнами иллюстративный.
+[Вдоль панелей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#cycles) · [Витражи](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#daylight) · [Панорама 360°](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#panorama) · [Потолок](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#ceiling) · [Стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#walls) · [Ковролин](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#carpet) · [3D-модель](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=finish1#coworking)
 
-Выберите «Коворкинг 3D» или «Зал 3D», чтобы посмотреть расстановку сверху или изнутри. Меняйте масштаб двумя пальцами или колёсиком. Для интерактивной модели и панорамы нужен браузер с WebGL 2. Статичные виды доступны и без WebGL.
+Для поворота панорамы перемещайте изображение пальцем или мышью. В 3D-модели можно осмотреть каждый этаж сверху и изнутри. Масштаб меняется двумя пальцами или колёсиком. Для интерактивных режимов нужен браузер с WebGL 2. Статичные изображения доступны и без WebGL.
 
-В интерактивной модели упрощены освещение и мелкие предметы. Во вкладке «Эскизы» сохранены шесть ранних художественных иллюстраций с первоначальным потолком. Актуальные виды представлены в разделах «Рендеры» и «360°».
-
-### Расстановка мебели
-
-- [Коворкинг на 48 мест](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#plan) — 20 за общими столами, 12 у окон, 6 в командной зоне, 4 у стены с номером 03 и 6 в индивидуальных кабинах.
-- [Места для самостоятельной подготовки](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#study) оборудованы перегородками, настольными лампами и розетками.
-- [Кофемашина и диспенсер питьевой воды](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#coffee) размещены у лестницы.
-- [Кабины 01–04 у стены](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#cabins) и [кабины 05–06 в центре](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#pair).
-- [Конференц-зал на 40 зрителей](https://001ezy.github.io/tash-rabat-walks/tunduk-3d/?v=grid2#seating) — 39 кресел и одно место для посетителя на коляске.
-
-Вместимость по эскизу подлежит проверке с учётом эвакуации, доступности и вентиляции.
+Общие виды и панорамы подготовлены в Blender Cycles. В интерактивной модели освещение упрощено. Вид за окнами условный.
 
 ### Материалы и лицензии
 
